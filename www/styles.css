@@ -1,0 +1,65 @@
+:root {
+  --card-bg: #fffaf0;
+  --card-border: #d7c7ab;
+  --ink-soft: #5c5145;
+  --accent: #0f5c5c;
+  --accent-warm: #dd6b20;
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(221, 107, 32, 0.12), transparent 35%),
+    radial-gradient(circle at top left, rgba(15, 92, 92, 0.12), transparent 35%),
+    #f5f0e6;
+}
+
+.answer-card,
+.chunk-card,
+.status-badge {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(19, 42, 50, 0.08);
+}
+
+.answer-card,
+.chunk-card {
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.status-badge {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+
+.status-label {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.status-value,
+.status-line,
+.chunk-meta {
+  color: var(--ink-soft);
+}
+
+.chunk-text {
+  margin-top: 12px;
+  padding: 12px;
+  background: rgba(15, 92, 92, 0.05);
+  border-radius: 12px;
+  white-space: pre-wrap;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), #157171);
+  border-color: transparent;
+}
+
+.btn-default {
+  border-radius: 999px;
+}

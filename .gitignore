@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+Thumbs.db
+renv/
+data/index/*.rds
+data/source/*
+data/logs/*.jsonl
+!data/index/.gitkeep
+!data/source/.gitkeep
+!data/logs/.gitkeep
