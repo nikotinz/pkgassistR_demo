@@ -1,4 +1,4 @@
-# MAMS Copilot
+# pkgassistR_demo
 
 Local RAG demo for the `MAMS` R package using Shiny and a local Ollama runtime.
 
